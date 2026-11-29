@@ -6,7 +6,7 @@
 
 <p align="center"> ѕᴏғᴛѕʜᴀʀɪɴɢ ғᴀᴍɪʟᴀɪʟ ʙᴀʀʙᴀʀᴀ ʏᴜᴍᴇ!! ᴅᴏᴜʙʟᴇѕ/ғᴀɴѕ ɪɴᴛ </p>
 
-<p align="center"><a href="https://xxleolosrxx.straw.page">strawpage</a></p><p align="center"><a href="https://xxleoloserxx.atabook.org">ata</a></p><p align="center"><a href="https://en.pronouns.page/@xxleoloserxx">prns page</a></p>
+<p align="center"><a href="https://shinningstars.straw.page/home">strawpage</a></p><p align="center"><a href="https://xxleoloserxx.atabook.org">ata</a></p><p align="center"><a href="https://en.pronouns.page/@xxleoloserxx">prns page</a></p>
 
 <p align="center">
     <img width="100" src="https://file.garden/aulL0N_UjR-4kOB4/IMG_7265.webp" alt="barbara pegg from genshin gif">
